@@ -5,6 +5,7 @@ This article was contributed by Eliot Guerin.
 If your project has to be
 - Secure
 - avaliable offline
+
 you should host it yourself. Otherwise, you should use
 [Github Desktop](https://github.com/apps/desktop) or
 [Gitkraken](https://www.gitkraken.com/)
