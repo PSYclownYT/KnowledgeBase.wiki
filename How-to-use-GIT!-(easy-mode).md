@@ -70,4 +70,5 @@ use the `commit to main` button to publish your changes to the cloudsave
 # Advanced features:
 use Branches to seperate versions of your project, like a windows and macos version
 
-
+refer to (link here) for forking a repository
+refer to (link here) for using git via command line
